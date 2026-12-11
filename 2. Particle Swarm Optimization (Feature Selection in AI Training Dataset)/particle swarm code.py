@@ -195,7 +195,5 @@ plt.bar(
 )
 plt.title("Classification Accuracy Comparison")
 plt.ylabel("Accuracy (%)")
-
 plt.ylim(0, 100)
-
 plt.show()
