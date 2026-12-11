@@ -1,7 +1,4 @@
-# Visualization: Plot workload distribution on machines and learning curve
 fig, axes = plt.subplots(1, 2, figsize=(16, 6))
-
-# 1. Gantt chart / Workload bar plot
 machine_bars = [[] for _ in range(num_machines)]
 machine_times = np.zeros(num_machines)
 
@@ -21,13 +18,10 @@ axes[0].set_xlabel('Execution Time (seconds)')
 axes[0].set_ylabel('Resource Allocations')
 axes[0].set_title('Resource Scheduling Assignment (Best Schedule)')
 axes[0].grid(axis='x', linestyle='--', alpha=0.5)
-
-# 2. Convergence plot
 axes[1].plot(history, color='purple', linewidth=2)
 axes[1].set_title('ACO Convergence Curve')
 axes[1].set_xlabel('Iteration')
 axes[1].set_ylabel('Best Makespan')
 axes[1].grid(True, linestyle='--', alpha=0.5)
-
 plt.tight_layout()
 plt.show()
