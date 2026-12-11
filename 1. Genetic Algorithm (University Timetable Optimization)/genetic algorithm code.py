@@ -126,6 +126,7 @@ def check_clashes(chromosome):
         if chromosome[i] == chromosome[j]:
             clashes += 1
     return clashes
+    
 best = genetic_algorithm()
 print("\n========== FINAL TIMETABLE ==========")
 for slot in range(NUM_SLOTS):
@@ -133,6 +134,7 @@ for slot in range(NUM_SLOTS):
     for i in range(NUM_EXAMS):
         if best[i] == slot:
             print("  -", exams[i])
+            
 print("\n========== PERFORMANCE ==========")
 print("Fitness:", fitness(best))
 print("Number of clashes:", check_clashes(best))
@@ -140,4 +142,5 @@ if check_clashes(best) == 0:
     print("Status: FEASIBLE TIMETABLE")
 else:
     print("Status: CLASHES FOUND")
+    
 print("\nBest Chromosome:", best)
